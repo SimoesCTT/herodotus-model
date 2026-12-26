@@ -49,8 +49,7 @@ across a whole book.
 
 The easy way is the **Herodotus** Rust CLI: free demo (one document at a
 time, 3 a day), **Herodotus Pro US$9/month** for batch folders, whole
-books, glossary and style control. Email amexsimoes@gmail.com to
-subscribe. No refunds.
+books, glossary and style control. **Subscribe to Herodotus Pro (US$9/month):** [Stripe checkout](https://buy.stripe.com/cNi28keH50dz1BnfibbbG0C) or [Payhip](https://payhip.com/b/q9cBE). Your monthly unlock code is emailed after payment. No refunds.
 
 Developers may use the weights under Apache 2.0, including commercially,
 keeping the licence and attribution notices.
