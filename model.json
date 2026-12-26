@@ -1,0 +1,13 @@
+{
+  "name": "Herodotus translation model",
+  "version": "1.0.0",
+  "format": "GGUF Q4_K_M",
+  "parameters": "1.8B",
+  "languages": 102,
+  "filename": "herodotus-model.gguf",
+  "size_bytes": 1348432160,
+  "sha256": "bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942",
+  "download_url": "https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF/resolve/main/Hy-MT3-1.8B-Q4_K_M.gguf",
+  "licence": "Apache-2.0",
+  "attribution": "See ATTRIBUTION.md"
+}
